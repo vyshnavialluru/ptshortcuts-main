@@ -1,0 +1,724 @@
+{
+  "certification": "110",
+  "categories": [
+    {
+      "name": "Lesson 1",
+      "shortcuts": [
+        {
+          "command_name": "Open Session Setup Window",
+          "context": "Show or hide the Session Setup window.",
+          "keys_mac": ["Command", "Num2"],
+          "keys_win": ["Ctrl", "Num2"],
+          "difficulty": 2,
+          "input_type": "key_combo",
+          "weight": 5
+        },
+        {
+          "command_name": "Import I/O Settings to All Tabs",
+          "context": "Apply an I/O Setup import to all tabs at once.",
+          "keys_mac": ["Option", "Click"],
+          "keys_win": ["Alt", "Click"],
+          "difficulty": 2,
+          "input_type": "modifier_click",
+          "weight": 5
+        }
+      ]
+    },
+    {
+      "name": "Lesson 2",
+      "shortcuts": [
+        {
+          "command_name": "Zoom Toggle",
+          "context": "Toggle zoom between the current view and the previous zoom level.",
+          "keys_mac": ["E"],
+          "keys_win": ["E"],
+          "difficulty": 2,
+          "input_type": "single_key",
+          "weight": 5
+        },
+        {
+          "command_name": "Activate Main Counter",
+          "context": "Select a field of the Main Counter to type a location (numeric keypad).",
+          "keys_mac": ["Num*"],
+          "keys_win": ["Num*"],
+          "difficulty": 2,
+          "input_type": "single_key",
+          "weight": 5
+        },
+        {
+          "command_name": "Activate Sub Counter",
+          "context": "Select a field of the Edit Selection Start section to type a location (numeric keypad).",
+          "keys_mac": ["Num/"],
+          "keys_win": ["Num/"],
+          "difficulty": 2,
+          "input_type": "single_key",
+          "weight": 5
+        },
+        {
+          "command_name": "Slide Timeline Selection",
+          "context": "Move a Timeline selection in time without changing its length.",
+          "keys_mac": ["Option", "Click"],
+          "keys_win": ["Alt", "Click"],
+          "difficulty": 3,
+          "input_type": "modifier_click",
+          "weight": 3
+        },
+        {
+          "command_name": "Memory Locations Window",
+          "context": "Show or hide the Memory Locations window (numeric keypad).",
+          "keys_mac": ["Command", "Num5"],
+          "keys_win": ["Ctrl", "Num5"],
+          "difficulty": 2,
+          "input_type": "key_combo",
+          "weight": 5
+        },
+        {
+          "command_name": "Create Memory Location",
+          "context": "Create a new Memory Location at the current position (numeric keypad).",
+          "keys_mac": ["Num Enter"],
+          "keys_win": ["Num Enter"],
+          "difficulty": 1,
+          "input_type": "single_key",
+          "weight": 8
+        },
+        {
+          "command_name": "Recall Memory Location",
+          "context": "Recall a Memory Location by its number (numeric keypad).",
+          "keys_mac": [["Num."], ["AnyDigit"], ["Num."]],
+          "keys_win": [["Num."], ["AnyDigit"], ["Num."]],
+          "difficulty": 2,
+          "input_type": "key_sequence",
+          "weight": 5,
+          "absorb_steps": [1]
+        },
+        {
+          "command_name": "Add Ruler Marker",
+          "context": "Add a marker at the cursor position by clicking in a ruler.",
+          "keys_mac": ["Control", "Click"],
+          "keys_win": ["Start", "Click"],
+          "difficulty": 2,
+          "input_type": "modifier_click",
+          "weight": 5
+        },
+        {
+          "command_name": "Close All Floating Windows",
+          "context": "Close all floating windows in the session.",
+          "keys_mac": ["Control", "Option", "Command", "W"],
+          "keys_win": ["Ctrl", "Start", "Alt", "W"],
+          "difficulty": 3,
+          "input_type": "key_combo",
+          "weight": 3
+        },
+        {
+          "command_name": "Create Window Configuration",
+          "context": "Create a new numbered Window Configuration (numeric keypad).",
+          "keys_mac": [["Num."], ["AnyDigit"], ["Num+"]],
+          "keys_win": [["Num."], ["AnyDigit"], ["Num+"]],
+          "difficulty": 2,
+          "input_type": "key_sequence",
+          "weight": 5,
+          "absorb_steps": [1]
+        },
+        {
+          "command_name": "Recall Window Configuration",
+          "context": "Recall a saved Window Configuration by its number (numeric keypad).",
+          "keys_mac": [["Num."], ["AnyDigit"], ["Num*"]],
+          "keys_win": [["Num."], ["AnyDigit"], ["Num*"]],
+          "difficulty": 2,
+          "input_type": "key_sequence",
+          "weight": 5,
+          "absorb_steps": [1]
+        }
+      ]
+    },
+    {
+      "name": "Lesson 3",
+      "shortcuts": [
+        {
+          "command_name": "Create Audio Track from Empty Space",
+          "context": "Create a new Audio track (double-click in an empty space of the Edit, Mix, or Tracks List).",
+          "keys_mac": ["Command", "Double-Click"],
+          "keys_win": ["Ctrl", "Double-Click"],
+          "difficulty": 2,
+          "input_type": "modifier_click",
+          "weight": 5
+        },
+        {
+          "command_name": "Create Auxiliary Input from Empty Space",
+          "context": "Create a new Auxiliary Input track (double-click in an empty space).",
+          "keys_mac": ["Control", "Double-Click"],
+          "keys_win": ["Start", "Double-Click"],
+          "difficulty": 3,
+          "input_type": "modifier_click",
+          "weight": 3
+        },
+        {
+          "command_name": "Create Instrument Track from Empty Space",
+          "context": "Create a new Instrument track (double-click in an empty space).",
+          "keys_mac": ["Option", "Double-Click"],
+          "keys_win": ["Alt", "Double-Click"],
+          "difficulty": 3,
+          "input_type": "modifier_click",
+          "weight": 3
+        },
+        {
+          "command_name": "Create Master Fader from Empty Space",
+          "context": "Create a new Master Fader track (double-click in an empty space).",
+          "keys_mac": ["Shift", "Double-Click"],
+          "keys_win": ["Shift", "Double-Click"],
+          "difficulty": 3,
+          "input_type": "modifier_click",
+          "weight": 3
+        },
+        {
+          "command_name": "Store Batch Rename Preset",
+          "context": "Store the current batch rename settings to a preset button.",
+          "keys_mac": ["Command", "Click"],
+          "keys_win": ["Ctrl", "Click"],
+          "difficulty": 3,
+          "input_type": "modifier_click",
+          "weight": 3
+        },
+        {
+          "command_name": "Solo Track",
+          "context": "Solo or unsolo the selected track.",
+          "keys_mac": ["Shift", "S"],
+          "keys_win": ["Shift", "S"],
+          "difficulty": 1,
+          "input_type": "key_combo",
+          "weight": 8
+        },
+        {
+          "command_name": "Mute Track",
+          "context": "Mute or unmute the selected track.",
+          "keys_mac": ["Shift", "M"],
+          "keys_win": ["Shift", "M"],
+          "difficulty": 1,
+          "input_type": "key_combo",
+          "weight": 8
+        },
+        {
+          "command_name": "Open/Close Folder Track",
+          "context": "Open or close a Folder track.",
+          "keys_mac": ["Shift", "F"],
+          "keys_win": ["Shift", "F"],
+          "difficulty": 2,
+          "input_type": "key_combo",
+          "weight": 5
+        },
+        {
+          "command_name": "Scroll Track Into View",
+          "context": "Scroll a track into view in both the Mix and Edit windows.",
+          "keys_mac": ["Shift", "Control", "Click"],
+          "keys_win": ["Shift", "Start", "Click"],
+          "difficulty": 3,
+          "input_type": "modifier_click",
+          "weight": 3
+        }
+      ]
+    },
+    {
+      "name": "Lesson 4",
+      "shortcuts": [
+        {
+          "command_name": "Audition Clip from Clips List",
+          "context": "Preview a clip by clicking on it in the Clips List.",
+          "keys_mac": ["Option", "Click"],
+          "keys_win": ["Alt", "Click"],
+          "difficulty": 2,
+          "input_type": "modifier_click",
+          "weight": 5
+        },
+        {
+          "command_name": "Create Clip Group",
+          "context": "Group selected clips into a Clip Group.",
+          "keys_mac": ["Option", "Command", "G"],
+          "keys_win": ["Ctrl", "Alt", "G"],
+          "difficulty": 2,
+          "input_type": "key_combo",
+          "weight": 5
+        },
+        {
+          "command_name": "Ungroup Clip Group",
+          "context": "Ungroup a Clip Group.",
+          "keys_mac": ["Option", "Command", "U"],
+          "keys_win": ["Ctrl", "Alt", "U"],
+          "difficulty": 2,
+          "input_type": "key_combo",
+          "weight": 5
+        },
+        {
+          "command_name": "Regroup Clip Group",
+          "context": "Regroup a previously ungrouped Clip Group.",
+          "keys_mac": ["Option", "Command", "R"],
+          "keys_win": ["Ctrl", "Alt", "R"],
+          "difficulty": 2,
+          "input_type": "key_combo",
+          "weight": 5
+        }
+      ]
+    },
+    {
+      "name": "Lesson 5",
+      "shortcuts": [
+        {
+          "command_name": "Freeze All Tracks",
+          "context": "Freeze all tracks in the session at once by clicking one track's Freeze icon.",
+          "keys_mac": ["Option", "Click"],
+          "keys_win": ["Alt", "Click"],
+          "difficulty": 2,
+          "input_type": "modifier_click",
+          "weight": 5
+        },
+        {
+          "command_name": "Freeze Selected Tracks",
+          "context": "Freeze all selected tracks at once.",
+          "keys_mac": ["Shift", "Option", "Click"],
+          "keys_win": ["Shift", "Alt", "Click"],
+          "difficulty": 3,
+          "input_type": "modifier_click",
+          "weight": 3
+        },
+        {
+          "command_name": "Store Bounce Preset",
+          "context": "Store the current bounce settings to a preset button.",
+          "keys_mac": ["Command", "Click"],
+          "keys_win": ["Ctrl", "Click"],
+          "difficulty": 3,
+          "input_type": "modifier_click",
+          "weight": 3
+        },
+        {
+          "command_name": "Reset Clip Gain to Unity",
+          "context": "Reset a Clip Gain fader to unity (0 dB).",
+          "keys_mac": ["Option", "Click"],
+          "keys_win": ["Alt", "Click"],
+          "difficulty": 2,
+          "input_type": "modifier_click",
+          "weight": 5
+        },
+        {
+          "command_name": "Fine Clip Gain Control",
+          "context": "Adjust a Clip Gain fader with fine control resolution.",
+          "keys_mac": ["Command", "Click"],
+          "keys_win": ["Ctrl", "Click"],
+          "difficulty": 2,
+          "input_type": "modifier_click",
+          "weight": 5
+        },
+        {
+          "command_name": "Show Clip Gain Info",
+          "context": "Show or hide the Clip Gain info view.",
+          "keys_mac": ["Shift", "Control", "="],
+          "keys_win": ["Shift", "Start", "="],
+          "difficulty": 2,
+          "input_type": "key_combo",
+          "weight": 5
+        },
+        {
+          "command_name": "Show Clip Gain Line",
+          "context": "Show or hide the Clip Gain line view.",
+          "keys_mac": ["Shift", "Control", "-"],
+          "keys_win": ["Shift", "Start", "-"],
+          "difficulty": 2,
+          "input_type": "key_combo",
+          "weight": 5
+        },
+        {
+          "command_name": "Nudge Clip Gain Up",
+          "context": "Nudge Clip Gain breakpoints higher.",
+          "keys_mac": ["Shift", "Control", "Up Arrow"],
+          "keys_win": ["Shift", "Start", "Up Arrow"],
+          "difficulty": 3,
+          "input_type": "key_combo",
+          "weight": 3
+        },
+        {
+          "command_name": "Nudge Clip Gain Down",
+          "context": "Nudge Clip Gain breakpoints lower.",
+          "keys_mac": ["Shift", "Control", "Down Arrow"],
+          "keys_win": ["Shift", "Start", "Down Arrow"],
+          "difficulty": 3,
+          "input_type": "key_combo",
+          "weight": 3
+        },
+        {
+          "command_name": "Nudge Breakpoint Later",
+          "context": "Move Clip Gain breakpoints later by the nudge value (numeric keypad).",
+          "keys_mac": ["Shift", "Control", "Num+"],
+          "keys_win": ["Shift", "Start", "Num+"],
+          "difficulty": 3,
+          "input_type": "key_combo",
+          "weight": 3
+        },
+        {
+          "command_name": "Nudge Breakpoint Earlier",
+          "context": "Move Clip Gain breakpoints earlier by the nudge value (numeric keypad).",
+          "keys_mac": ["Shift", "Control", "Num-"],
+          "keys_win": ["Shift", "Start", "Num-"],
+          "difficulty": 3,
+          "input_type": "key_combo",
+          "weight": 3
+        },
+        {
+          "command_name": "Remove Elastic Audio Event",
+          "context": "Remove an Elastic Audio event marker with the Pencil tool.",
+          "keys_mac": ["Option", "Click"],
+          "keys_win": ["Alt", "Click"],
+          "difficulty": 3,
+          "input_type": "modifier_click",
+          "weight": 3
+        },
+        {
+          "command_name": "Place Warp Marker",
+          "context": "Place a Warp Marker at the desired location using the Grabber tool.",
+          "keys_mac": ["Control", "Click"],
+          "keys_win": ["Start", "Click"],
+          "difficulty": 3,
+          "input_type": "modifier_click",
+          "weight": 3
+        },
+        {
+          "command_name": "Remove Warp Marker",
+          "context": "Remove a Warp Marker using the Pencil tool.",
+          "keys_mac": ["Option", "Click"],
+          "keys_win": ["Alt", "Click"],
+          "difficulty": 3,
+          "input_type": "modifier_click",
+          "weight": 3
+        }
+      ]
+    },
+    {
+      "name": "Lesson 6",
+      "shortcuts": [
+        {
+          "command_name": "Import to New Track from Browser",
+          "context": "Force Pro Tools to create new tracks when importing files from a browser.",
+          "keys_mac": ["Shift", "Click"],
+          "keys_win": ["Shift", "Click"],
+          "difficulty": 2,
+          "input_type": "modifier_click",
+          "weight": 5
+        },
+        {
+          "command_name": "Import Session Data",
+          "context": "Open the Import Session Data dialog.",
+          "keys_mac": ["Shift", "Option", "I"],
+          "keys_win": ["Shift", "Alt", "I"],
+          "difficulty": 2,
+          "input_type": "key_combo",
+          "weight": 5
+        },
+        {
+          "command_name": "Import All as New Tracks",
+          "context": "Import all source session tracks as new tracks at once in the Import Session Data dialog.",
+          "keys_mac": ["Option", "Click"],
+          "keys_win": ["Alt", "Click"],
+          "difficulty": 3,
+          "input_type": "modifier_click",
+          "weight": 3
+        },
+        {
+          "command_name": "Store Import Preset",
+          "context": "Store the current import settings to a preset button.",
+          "keys_mac": ["Command", "Click"],
+          "keys_win": ["Ctrl", "Click"],
+          "difficulty": 3,
+          "input_type": "modifier_click",
+          "weight": 3
+        }
+      ]
+    },
+    {
+      "name": "Lesson 7",
+      "shortcuts": [
+        {
+          "command_name": "Trim from Beginning",
+          "context": "Trim from the beginning of a clip to the insertion point.",
+          "keys_mac": ["A"],
+          "keys_win": ["A"],
+          "difficulty": 2,
+          "input_type": "single_key",
+          "weight": 5
+        },
+        {
+          "command_name": "Trim from End",
+          "context": "Trim from the end of a clip to the insertion point.",
+          "keys_mac": ["S"],
+          "keys_win": ["S"],
+          "difficulty": 2,
+          "input_type": "single_key",
+          "weight": 5
+        },
+        {
+          "command_name": "Trim to Selection",
+          "context": "Trim a clip to the current edit selection.",
+          "keys_mac": ["Command", "T"],
+          "keys_win": ["Ctrl", "T"],
+          "difficulty": 1,
+          "input_type": "key_combo",
+          "weight": 8
+        },
+        {
+          "command_name": "Toggle Dynamic Transport",
+          "context": "Enable or disable Dynamic Transport mode.",
+          "keys_mac": ["Control", "Command", "P"],
+          "keys_win": ["Start", "Ctrl", "P"],
+          "difficulty": 2,
+          "input_type": "key_combo",
+          "weight": 5
+        },
+        {
+          "command_name": "Store Fade Preset",
+          "context": "Store the current fade settings to a preset button in a Fades dialog box.",
+          "keys_mac": ["Command", "Click"],
+          "keys_win": ["Ctrl", "Click"],
+          "difficulty": 3,
+          "input_type": "modifier_click",
+          "weight": 3
+        },
+        {
+          "command_name": "Save Fade Setting",
+          "context": "Save settings for the currently open Fades dialog.",
+          "keys_mac": ["Shift", "Command", "S"],
+          "keys_win": ["Shift", "Ctrl", "S"],
+          "difficulty": 2,
+          "input_type": "key_combo",
+          "weight": 5
+        },
+        {
+          "command_name": "Create Group",
+          "context": "Create a new mix or edit group.",
+          "keys_mac": ["Command", "G"],
+          "keys_win": ["Ctrl", "G"],
+          "difficulty": 1,
+          "input_type": "key_combo",
+          "weight": 8
+        }
+      ]
+    },
+    {
+      "name": "Lesson 8",
+      "shortcuts": [
+        {
+          "command_name": "Open MIDI Editor",
+          "context": "Open the MIDI Editor window.",
+          "keys_mac": ["Control", "="],
+          "keys_win": ["Start", "="],
+          "difficulty": 2,
+          "input_type": "key_combo",
+          "weight": 5
+        },
+        {
+          "command_name": "Nudge Note Diatonically",
+          "context": "Nudge a MIDI note pitch by diatonic steps in the MIDI Editor.",
+          "keys_mac": ["Control", "Up/Down Arrow"],
+          "keys_win": ["Start", "Up/Down Arrow"],
+          "difficulty": 3,
+          "input_type": "key_combo",
+          "weight": 3
+        },
+        {
+          "command_name": "Nudge Note by Octave",
+          "context": "Nudge a MIDI note pitch by one octave in the MIDI Editor.",
+          "keys_mac": ["Shift", "Up/Down Arrow"],
+          "keys_win": ["Shift", "Up/Down Arrow"],
+          "difficulty": 3,
+          "input_type": "key_combo",
+          "weight": 3
+        }
+      ]
+    },
+    {
+      "name": "Lesson 9",
+      "shortcuts": [
+        {
+          "command_name": "Open Video Window",
+          "context": "Show or hide the Video window (numeric keypad).",
+          "keys_mac": ["Command", "Num9"],
+          "keys_win": ["Ctrl", "Num9"],
+          "difficulty": 2,
+          "input_type": "key_combo",
+          "weight": 5
+        },
+        {
+          "command_name": "Align Clip Start to Cursor",
+          "context": "Snap the start of a clip to the edit cursor using the Grabber tool.",
+          "keys_mac": ["Control", "Click"],
+          "keys_win": ["Start", "Click"],
+          "difficulty": 2,
+          "input_type": "modifier_click",
+          "weight": 5
+        },
+        {
+          "command_name": "Align Clip End to Cursor",
+          "context": "Snap the end of a clip to the edit cursor using the Grabber tool.",
+          "keys_mac": ["Control", "Command", "Click"],
+          "keys_win": ["Start", "Ctrl", "Click"],
+          "difficulty": 3,
+          "input_type": "modifier_click",
+          "weight": 3
+        },
+        {
+          "command_name": "Add Sync Point",
+          "context": "Identify a sync point at the current cursor location within a clip.",
+          "keys_mac": ["Command", ","],
+          "keys_win": ["Ctrl", ","],
+          "difficulty": 2,
+          "input_type": "key_combo",
+          "weight": 5
+        },
+        {
+          "command_name": "Align Sync Point to Cursor",
+          "context": "Snap a clip's sync point to the edit cursor using the Grabber tool.",
+          "keys_mac": ["Shift", "Control", "Click"],
+          "keys_win": ["Shift", "Start", "Click"],
+          "difficulty": 3,
+          "input_type": "modifier_click",
+          "weight": 3
+        },
+        {
+          "command_name": "Store Clip Effect Preset",
+          "context": "Store the current Clip Effect settings to a preset button.",
+          "keys_mac": ["Command", "Click"],
+          "keys_win": ["Ctrl", "Click"],
+          "difficulty": 3,
+          "input_type": "modifier_click",
+          "weight": 3
+        }
+      ]
+    },
+    {
+      "name": "Lesson 10",
+      "shortcuts": [
+        {
+          "command_name": "Mirror Output",
+          "context": "Mirror the output of a track or bus by selecting additional output paths.",
+          "keys_mac": ["Control", "Click"],
+          "keys_win": ["Start", "Click"],
+          "difficulty": 3,
+          "input_type": "modifier_click",
+          "weight": 3
+        },
+        {
+          "command_name": "Expand Send in Mixer",
+          "context": "Expand a send to show its controls in the Mix window.",
+          "keys_mac": ["Command", "Click"],
+          "keys_win": ["Ctrl", "Click"],
+          "difficulty": 2,
+          "input_type": "modifier_click",
+          "weight": 5
+        },
+        {
+          "command_name": "Automation Window",
+          "context": "Open or close the Automation window (numeric keypad).",
+          "keys_mac": ["Command", "Num4"],
+          "keys_win": ["Ctrl", "Num4"],
+          "difficulty": 2,
+          "input_type": "key_combo",
+          "weight": 5
+        },
+        {
+          "command_name": "Clear All Automation Playlists",
+          "context": "Clear all automation playlists on the selected track.",
+          "keys_mac": ["Control", "Delete"],
+          "keys_win": ["Start", "Delete"],
+          "difficulty": 2,
+          "input_type": "key_combo",
+          "weight": 5
+        },
+        {
+          "command_name": "Nudge Automation Later",
+          "context": "Move selected automation breakpoints later by the nudge value (numeric keypad).",
+          "keys_mac": ["Num+"],
+          "keys_win": ["Num+"],
+          "difficulty": 3,
+          "input_type": "single_key",
+          "weight": 3
+        },
+        {
+          "command_name": "Nudge Automation Earlier",
+          "context": "Move selected automation breakpoints earlier by the nudge value (numeric keypad).",
+          "keys_mac": ["Num-"],
+          "keys_win": ["Num-"],
+          "difficulty": 3,
+          "input_type": "single_key",
+          "weight": 3
+        },
+        {
+          "command_name": "Suspend Track Automation",
+          "context": "Suspend the displayed automation parameter on a single track.",
+          "keys_mac": ["Command", "Click"],
+          "keys_win": ["Ctrl", "Click"],
+          "difficulty": 3,
+          "input_type": "modifier_click",
+          "weight": 3
+        },
+        {
+          "command_name": "Suspend All Tracks Automation",
+          "context": "Suspend the displayed automation parameter on all tracks.",
+          "keys_mac": ["Option", "Command", "Click"],
+          "keys_win": ["Alt", "Ctrl", "Click"],
+          "difficulty": 3,
+          "input_type": "modifier_click",
+          "weight": 3
+        },
+        {
+          "command_name": "Toggle All Group",
+          "context": "Activate or deactivate the All group in the Mix window.",
+          "keys_mac": ["Shift", "1"],
+          "keys_win": ["Shift", "1"],
+          "difficulty": 3,
+          "input_type": "key_combo",
+          "weight": 3
+        },
+        {
+          "command_name": "Show Only Group Members",
+          "context": "Show only the members of a Mix or Edit Group, hiding all other tracks.",
+          "keys_mac": ["Control", "Click"],
+          "keys_win": ["Start", "Click"],
+          "difficulty": 3,
+          "input_type": "modifier_click",
+          "weight": 3
+        },
+        {
+          "command_name": "Show Group Members",
+          "context": "Add the tracks of a group to the current display without hiding other tracks.",
+          "keys_mac": ["Shift", "Control", "Click"],
+          "keys_win": ["Shift", "Start", "Click"],
+          "difficulty": 3,
+          "input_type": "modifier_click",
+          "weight": 3
+        },
+        {
+          "command_name": "Select Unused Clips",
+          "context": "Select all unused clips in the Clips List.",
+          "keys_mac": ["Shift", "Command", "U"],
+          "keys_win": ["Shift", "Ctrl", "U"],
+          "difficulty": 2,
+          "input_type": "key_combo",
+          "weight": 5
+        },
+        {
+          "command_name": "Clear Selected Clips",
+          "context": "Clear selected clips from the Clips List.",
+          "keys_mac": ["Shift", "Command", "B"],
+          "keys_win": ["Shift", "Ctrl", "B"],
+          "difficulty": 2,
+          "input_type": "key_combo",
+          "weight": 5
+        },
+        {
+          "command_name": "Select All Clips",
+          "context": "Select all clips in the Clips List.",
+          "keys_mac": ["Shift", "Command", "A"],
+          "keys_win": ["Shift", "Ctrl", "A"],
+          "difficulty": 2,
+          "input_type": "key_combo",
+          "weight": 5
+        }
+      ]
+    }
+  ]
+}
